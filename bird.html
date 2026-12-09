@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Independent Final Bird Project</title>
+
+         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+           integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+           crossorigin=""/>
+
+         <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+           crossorigin=""></script>
+
+		<style type="text/css">
+		html, body { margin: 0; padding: 0; height: 100%; }
+		#map { min-height: 100%; }
+		</style>
+    </head>
+
+    <body>
+        <div id="map" style="height: 500px"></div>
+
+        <script type="text/javascript">
+
+          var map = L.map('map', {
+              center: [41.8443537,-87.7207498],
+              zoom: 10
+          });
+
+          L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+               attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a>',
+               maxZoom: 15,
+               minZoom: 5
+            }).addTo(map);
+			
+		var birdIcon = L.icon({
+		iconUrl: 'robin.png', // url that links to the icon image file, saved in the same folder as the current page 
+		iconSize:     [30, 30], // size of the icon image in pixels
+		iconAnchor:   [19, 19], // the top left corner of the icon will be aligned so that this point is at the marker's geographical location
+		popupAnchor:  [0, -10] // point from which the popup should open, relative to the iconAnchor
+			});
+		
+		var marker1 = L.marker([41.9795108,-87.7215886], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		// NEIU campus
+		var marker2 = L.marker([41.9742715,-87.7310176], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		// gompers park
+		var marker3 = L.marker([41.9590563,-87.6981585], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		// horner park
+		var marker4 = L.marker([41.9868055,-87.6895129], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		//west ridge
+		var marker5 = L.marker([41.9631998,-87.6353243], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		//montrose point
+		var marker6 = L.marker([41.973651,-87.70369], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		//river park
+		var marker7 = L.marker([41.983584,-87.719298], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		//peterson park and walking stick woods
+		var marker8 = L.marker([42.1135132,-87.7758372], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		//skokie lagoons
+		var marker9 = L.marker([41.988015,-87.7243015], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		//NPVNC 
+		var marker10 = L.marker([41.6061821,-87.6874333], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		//GMP
+		var marker11 = L.marker([41.9805794,-87.7449719], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
+		//LaBagh Woods
+		
+		var pic1 = '<img src=".jpg" alt="Naengmyeony" width="200">';
+		var pic2 = '<img src=".jpg" alt="Khao Na Ped" width="200">';
+		var pic3 = '<img src=".jpg" alt="Oromo" width="200">';
+		var pic4 = '<img src=" " alt=" " width="200">';
+		var pic5 = '<img src=" " alt=" " width="200">';
+		var pic6 = '<img src=" " alt=" " width="200">';
+		var pic7 = '<img src=" " alt=" " width="200">';
+		var pic8 = '<img src=" " alt=" " width="200">';
+		var pic9 = '<img src=" " alt=" " width="200">';
+		var pic10 = '<img src=" " alt=" " width="200">';
+		var pic11 = '<img src=" " alt=" " width="200">';
+
+		marker1.bindPopup('<p style="color:#873B01; background-color:#B2FF82; font-weight:bold"> My </p>' + pic1);
+		marker2.bindPopup('<p style="color:#F09000; font-weight:bold"> My </p>' + pic2);
+		marker3.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic3);
+		marker4.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic4);
+		marker5.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic5);
+		marker6.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic6);
+		marker7.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic7);
+		marker8.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic8);
+		marker9.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic9);
+		marker10.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic10);
+		marker11.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic11);
+		
+        </script>
+   </body>
+</html>
