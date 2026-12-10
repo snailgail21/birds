@@ -27,11 +27,11 @@
               zoom: 10
           });
 
-          L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
-               attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a>',
+          L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+				attribution: 'Tiles &copy; Esri &mdash; Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community',
                maxZoom: 15,
-               minZoom: 5
-            }).addTo(map);
+               minZoom: 5,
+             }).addTo(map);
 			
 		var birdIcon = L.icon({
 		iconUrl: 'robin.png', // url that links to the icon image file, saved in the same folder as the current page 
@@ -63,29 +63,26 @@
 		var marker11 = L.marker([41.9805794,-87.7449719], {icon: birdIcon, alt: "icon of a cartoon robin"}).addTo(map);
 		//LaBagh Woods
 		
-		var pic1 = '<img src=".jpg" alt="Naengmyeony" width="200">';
-		var pic2 = '<img src=".jpg" alt="Khao Na Ped" width="200">';
-		var pic3 = '<img src=".jpg" alt="Oromo" width="200">';
-		var pic4 = '<img src=" " alt=" " width="200">';
-		var pic5 = '<img src=" " alt=" " width="200">';
-		var pic6 = '<img src=" " alt=" " width="200">';
-		var pic7 = '<img src=" " alt=" " width="200">';
-		var pic8 = '<img src=" " alt=" " width="200">';
-		var pic9 = '<img src=" " alt=" " width="200">';
-		var pic10 = '<img src=" " alt=" " width="200">';
-		var pic11 = '<img src=" " alt=" " width="200">';
+		var pic1 = '<img src="AMKE_NEIU.jpg" alt="American Kestrel perched on top of a tree" width="200">';
+		var pic2 = '<img src="BCNH_GP.jpg" alt="Black-crowned Night Heron all nestled up within itself and perched on a log" width="200">';
+		var pic3 = '<img src="AMKE_HP.jpg" alt="American Kestrel caught in flight" width="200">';
+		var pic4 = '<img src="GBH_WRNP.jpg" alt="A juvenile Great Blue Heron walking just behind our class" width="200">';
+		var pic5 = '<img src="MERL_MPBP" alt="A Merlin was spotted perched high up in a tree that morning" width="200">';
+		var pic6 = '<img src="MILTON_RP" alt="From left to right, a male Mallard, a female Mallard, and a male hybrid-domesticated duck swimming along a river bank" width="200">';
+		var pic7 = '<img src="HAWO_NPVNC" alt="A Hairy Woodpecker can be seen behind a suet feeder that it is feeding from" width="200">';
+		var pic8 = '<img src="RTHA_GMP" alt="Two Red-tailed Hawks perched next to each other on a tree branch" width="200">';
 
-		marker1.bindPopup('<p style="color:#873B01; background-color:#B2FF82; font-weight:bold"> My </p>' + pic1);
-		marker2.bindPopup('<p style="color:#F09000; font-weight:bold"> My </p>' + pic2);
-		marker3.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic3);
-		marker4.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic4);
-		marker5.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic5);
-		marker6.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic6);
-		marker7.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic7);
-		marker8.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic8);
-		marker9.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic9);
-		marker10.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic10);
-		marker11.bindPopup('<p style="color:#009E10; font-weight:bold"> My </p>' + pic11);
+		marker1.bindPopup('<p style="color:#873B01; background-color:#B2FF82; font-weight:bold">Northeastern Illinois Univeristy<br>This was the American Kestrel we saw perching on the tops of trees</p>' + pic1);
+		marker2.bindPopup('<p style="color:#F09000; font-weight:bold">Gompers Park<br>This is a juvenile Black-crowned Night Heron all tucked up within itself</p>' + pic2);
+		marker3.bindPopup('<p style="color:#009E10; font-weight:bold">Horner Park<br>This is Jon Scott-Haines photo of an American Kestrel mid-flight</p>' + pic3);
+		marker4.bindPopup('<p style="color:#009E10; font-weight:bold">West Ridge Nature Park<br>A juvenile Great Blue Heron walking just behind our class</p>' + pic4);
+		marker5.bindPopup('<p style="color:#009E10; font-weight:bold">Montrose Point Bird Sanctuary<br>A Merlin was spotted perched high up in a tree that morning</p>' + pic5);
+		marker6.bindPopup('<p style="color:#009E10; font-weight:bold">River Park<br>Milton, the rightmost duck, is a resident duck at River Park. He is believed to be a hybrid between a domesticated and wild duck. Compare his size between that of the mallards on the left. I adore Milton!</p>' + pic6);
+		marker7.bindPopup('<p style="color:#009E10; font-weight:bold">Peterson Park and Walking Stick Woods</p>');
+		marker8.bindPopup('<p style="color:#009E10; font-weight:bold">Skokie Lagoons Forest Preserve</p>');
+		marker9.bindPopup('<p style="color:#009E10; font-weight:bold">North Park Village Nature Center<br>This is the best photo I could get of the Hairy Woodpecker feeding from the suet feeder. If you squint, you can see how long its bill is.</p>' + pic7);
+		marker10.bindPopup('<p style="color:#009E10; font-weight:bold">Gensburg-Markham Prairie<br>Two Red-tailed Hawks were perched next to each other on a tree branch on the northside of the prairie</p>' + pic8);
+		marker11.bindPopup('<p style="color:#009E10; font-weight:bold">LaBagh Woods</p>');
 		
         </script>
    </body>
